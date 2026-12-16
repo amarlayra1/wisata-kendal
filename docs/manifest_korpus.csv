@@ -1,0 +1,89 @@
+﻿id,nama,kategori,sumber_utama,file,status
+EXT001,Taman Kelinci Sukorejo,Wisata Buatan (Taman Rekreasi),https://www.kendalkab.go.id/pariwisata/id/20210317001/taman_kelinci_sukorejo,EXT001_taman_kelinci_sukorejo.md,processed
+EXT002,Curug Lawe Sicepit (Curug Lawe Secepit),Wisata Alam (Air Terjun),https://www.kendalkab.go.id/pariwisata/id/20210316002/curug_lawe_sicepit,EXT002_curug_lawe_sicepit_curug_lawe_secepit.md,processed
+EXT003,Lembah Nirwana,Agrowisata dan Wisata Buatan,https://kumparan.com/jendela-dunia/20-rekomendasi-destinasi-wisata-kendal-terbaik-untuk-dikunjungi-wisatawan-228UyT9WriN,EXT003_lembah_nirwana.md,processed
+EXT004,Taman Hutan Klorofil,Wisata Kota (Ruang Terbuka Hijau),https://kumparan.com/jendela-dunia/20-rekomendasi-destinasi-wisata-kendal-terbaik-untuk-dikunjungi-wisatawan-228UyT9WriN ; https://www.travelz.xyz/wisata-di-kendal/,EXT004_taman_hutan_klorofil.md,processed
+EXT005,Curug Citro Arum,Wisata Alam (Air Terjun),https://kumparan.com/jendela-dunia/20-rekomendasi-destinasi-wisata-kendal-terbaik-untuk-dikunjungi-wisatawan-228UyT9WriN ; https://www.travelz.xyz/wisata-di-kendal/,EXT005_curug_citro_arum.md,processed
+EXT006,Kali Bladon,Wisata Alam (Sungai),https://www.travelz.xyz/wisata-di-kendal/,EXT006_kali_bladon.md,processed
+EXT007,Pulau Tiban,Wisata Pantai,https://www.travelz.xyz/wisata-di-kendal/,EXT007_pulau_tiban.md,processed
+EXT008,Desa Wisata Kartika Beach,Desa Wisata dan Wisata Pantai,https://www.travelz.xyz/wisata-di-kendal/,EXT008_desa_wisata_kartika_beach.md,processed
+EXT009,Pantai Karangmalang,Wisata Pantai,https://www.travelz.xyz/wisata-di-kendal/,EXT009_pantai_karangmalang.md,processed
+EXT010,Pantai Muara Kencan,Wisata Pantai,https://www.travelz.xyz/wisata-di-kendal/,EXT010_pantai_muara_kencan.md,processed
+EXT011,Pantai Jomblom,Wisata Pantai (Mangrove),https://www.travelz.xyz/wisata-di-kendal/,EXT011_pantai_jomblom.md,processed
+EXT012,Curug Tundo Tigo,Wisata Alam (Air Terjun),https://www.travelz.xyz/wisata-di-kendal/,EXT012_curug_tundo_tigo.md,processed
+EXT013,Curug Corong,Wisata Alam (Air Terjun),https://www.travelz.xyz/wisata-di-kendal/,EXT013_curug_corong.md,processed
+EXT014,Agrowisata Ngebruk Patean,Agrowisata,https://www.travelz.xyz/wisata-di-kendal/,EXT014_agrowisata_ngebruk_patean.md,processed
+EXT015,Agrowisata Srendeng,Agrowisata dan Wisata Edukasi,https://www.travelz.xyz/wisata-di-kendal/,EXT015_agrowisata_srendeng.md,processed
+EXT016,Pemandian Air Panas Citra Asri Gonoharjo,Wisata Alam (Pemandian Air Panas),https://www.travelz.xyz/wisata-di-kendal/,EXT016_pemandian_air_panas_citra_asri_gonoharjo.md,processed
+EXT017,Puncak Gunung Ungaran,Wisata Alam (Pendakian),https://www.travelz.xyz/wisata-di-kendal/,EXT017_puncak_gunung_ungaran.md,processed
+EXT018,Bukit Watu Lawang,Wisata Alam (Bukit),https://www.travelz.xyz/wisata-di-kendal/,EXT018_bukit_watu_lawang.md,processed
+EXT019,Bukit Lutung,Wisata Alam (Bukit),https://www.travelz.xyz/wisata-di-kendal/,EXT019_bukit_lutung.md,processed
+EXT020,Bendungan Juwero,Wisata Sejarah dan Rekreasi,https://www.travelz.xyz/wisata-di-kendal/,EXT020_bendungan_juwero.md,processed
+EXT021,Bendungan Sojomerto,Wisata Sejarah dan Rekreasi,https://www.travelz.xyz/wisata-di-kendal/,EXT021_bendungan_sojomerto.md,processed
+EXT022,Kedung Pengilon (Terowongan Poncowati),Wisata Alam (Sungai),https://www.travelz.xyz/wisata-di-kendal/,EXT022_kedung_pengilon_terowongan_poncowati.md,processed
+EXT023,Pelabuhan Kendal,Wisata Pesisir,https://www.travelz.xyz/wisata-di-kendal/,EXT023_pelabuhan_kendal.md,processed
+EXT024,Makam Wali Joko,Wisata Sejarah dan Religi,https://www.travelz.xyz/wisata-di-kendal/,EXT024_makam_wali_joko.md,processed
+WIS001,Pantai Cahaya,Wisata Pantai dan Edutainment,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS001/pantai_cahaya,WIS001_pantai_cahaya.md,processed
+WIS002,Curug Sewu,Wisata Alam (Air Terjun),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS002/curug_sewu,WIS002_curug_sewu.md,processed
+WIS003,Santosa Stable (Desa Wisata Dewi Semberani),Desa Wisata dan Wisata Edukasi,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS003/santosa_stable,WIS003_santosa_stable.md,processed
+WIS004,Omah'e Opa Taman Donorojo,Wisata Buatan (Taman Rekreasi),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS004/omah_e_opa,WIS004_omah_e_opa.md,processed
+WIS005,River Walk Boja,Wisata Buatan (Taman Rekreasi),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS005/river_walk,WIS005_river_walk.md,processed
+WIS006,Agrowisata Tirto Arum Baru,Agrowisata dan Wisata Keluarga,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS006/tirto_arum_baru,WIS006_tirto_arum_baru.md,processed
+WIS007,Kolam Renang Boja,Wisata Buatan (Kolam Renang),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS007/kolam_renang_boja,WIS007_kolam_renang_boja.md,processed
+WIS008,Tirta Nusantara,Wisata Buatan (Wisata Air),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS008/tirta_nusantara,WIS008_tirta_nusantara.md,processed
+WIS010,Kapoeng Tepi Sawah,Wisata Buatan (Restoran dan Rekreasi),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS010/kapoeng_tepi_sawah,WIS010_kapoeng_tepi_sawah.md,processed
+WIS011,Six Water Game,Wisata Buatan (Wisata Air),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS011/six_water_game,WIS011_six_water_game.md,processed
+WIS012,Sekartama Waterland,Wisata Buatan (Wisata Air),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS012/sekartama_waterland,WIS012_sekartama_waterland.md,processed
+WIS014,Curug Jeglong,Wisata Alam (Air Terjun),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS014/curug_jeglong,WIS014_curug_jeglong.md,processed
+WIS015,Curug Pangelebur Gongso,Wisata Alam (Air Terjun),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS015/curug_pangelebur_gongso,WIS015_curug_pangelebur_gongso.md,processed
+WIS016,Curug Glawe,Wisata Alam (Air Terjun),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS016/curug_glawe,WIS016_curug_glawe.md,processed
+WIS017,Curug Semawur,Wisata Alam (Air Terjun),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS017/curug_semawur,WIS017_curug_semawur.md,processed
+WIS018,Selo Arjuno dan Bukit Bligo,Wisata Alam (Bukit Batu),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS018/selo_arjuno_bligo,WIS018_selo_arjuno_bligo.md,processed
+WIS019,Baon Pinus Forest Park (Hutan Pinus Nglimut),Wisata Alam (Hutan Pinus),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS019/baon_pinus_forest_park,WIS019_baon_pinus_forest_park.md,processed
+WIS020,Pantai Ngebum,Wisata Pantai,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS020/pantai_ngebum,WIS020_pantai_ngebum.md,processed
+WIS021,Pantai Indah Kemangi,Wisata Pantai,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS021/pantai_indah_kemangi,WIS021_pantai_indah_kemangi.md,processed
+WIS022,Pantai Moro,Wisata Pantai,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS022/pantai_moro,WIS022_pantai_moro.md,processed
+WIS023,Pantai Sendang Sikucing,Wisata Pantai,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS023/pantai_sendang_sikucing,WIS023_pantai_sendang_sikucing.md,processed
+WIS024,Tubing Genting,Wisata Alam (Petualangan Sungai),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS024/tubing_genting,WIS024_tubing_genting.md,processed
+WIS025,Nglimut Gonoharjo,Wisata Alam (Pemandian Air Panas),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS025/nglimut_gonoharjo,WIS025_nglimut_gonoharjo.md,processed
+WIS026,Danau Kebun Cengkeh (Danau Cengkehan),Wisata Alam (Danau),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS026/danau_kebun_cengkeh,WIS026_danau_kebun_cengkeh.md,processed
+WIS027,Danau Banaran,Wisata Alam (Danau),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS027/danau_banaran,WIS027_danau_banaran.md,processed
+WIS028,Kampoeng Djawa Sekatul,Agrowisata dan Desa Wisata,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS028/kampoeng_djawa_sekatul,WIS028_kampoeng_djawa_sekatul.md,processed
+WIS029,Promas Greenland,Wisata Buatan (Wisata Keluarga),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS029/promas_greenland,WIS029_promas_greenland.md,processed
+WIS030,Kebun Teh Medini,Wisata Alam (Perkebunan Teh),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS030/kebun_teh_medini,WIS030_kebun_teh_medini.md,processed
+WIS031,Agrowisata Plantera,Agrowisata,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS031/agro_wisata_plantera,WIS031_agro_wisata_plantera.md,processed
+WIS032,Goa Kiskendo,Wisata Alam (Gua),https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS032/goa_kiskendo,WIS032_goa_kiskendo.md,processed
+WIS033,Goa Bunda Maria Ratu Besokor,Wisata Religi,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS033/goa_bunda_maria_ratu,WIS033_goa_bunda_maria_ratu.md,processed
+WIS034,Masjid Agung Kendal,Wisata Sejarah dan Religi,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS034/masjid_agung_kendal,WIS034_masjid_agung_kendal.md,processed
+WIS035,Masjid Jami Sunan Abinawa (Masjid Pekuncen),Wisata Sejarah dan Religi,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS035/masjid_jami_sunan_abinawa,WIS035_masjid_jami_sunan_abinawa.md,processed
+WIS036,Klenteng Tri Dharma Weleri (Hian Thian Siang Tee),Wisata Religi dan Budaya,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS036/klenteng_tri_dharma,WIS036_klenteng_tri_dharma.md,processed
+WIS037,Makam Wali Gembyang,Wisata Sejarah dan Religi,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS037/makam_wali_gembyang,WIS037_makam_wali_gembyang.md,processed
+WIS038,Pendopo Makam Sunan Katong,Wisata Sejarah dan Religi,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS038/pendopo_makam_sunan_katong,WIS038_pendopo_makam_sunan_katong.md,processed
+WIS039,Desa Wisata Pakis,Desa Wisata,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS039/desa_pakis,WIS039_desa_pakis.md,processed
+WIS040,Desa Wisata Gondang,Desa Wisata,https://disporapar.kendalkab.go.id/peta_pariwisata/detail/WIS040/desa_gondang,WIS040_desa_gondang.md,processed
+CUL001,"""Sate Bumbon Kendal""","""kuliner_khas""","""https://kudasakti.kendalkab.go.id/frontend/mod_elibrary/docs/books/82/82_1481911726_buku_potret_wilayah_kabupaten_kendal_2020.pdf#page=65""",cul001_sate_bumbon_kendal.md,processed
+CUL002,"""Momoh Kendal""","""kuliner_khas""","""https://kudasakti.kendalkab.go.id/frontend/mod_elibrary/docs/books/82/82_1481911726_buku_potret_wilayah_kabupaten_kendal_2020.pdf#page=65""",cul002_momoh_kendal.md,processed
+CUL003,"""Kerupuk Petis Udang Kendal""","""kuliner_khas""","""https://kudasakti.kendalkab.go.id/frontend/mod_elibrary/docs/books/82/82_1481911726_buku_potret_wilayah_kabupaten_kendal_2020.pdf#page=65""",cul003_kerupuk_petis_udang_kendal.md,processed
+CUL004,"""Brongkos Kendal""","""kuliner_khas""","""https://www.kendalkab.go.id/berita/id/20261205001/pemkab_kendal_bersama_bobon_santoso_masak_brongkos_kenalkan_kuliner_khas""",cul004_brongkos_kendal.md,processed
+CUL005,"""Krupuk Rambak Kendal""","""kuliner_khas""","""https://visitjawatengah.jatengprov.go.id/id/regency/kabupaten-kendal/kuliner""",cul005_krupuk_rambak_kendal.md,processed
+CUL011,"""Sumpil Kendal""","""kuliner_khas""","""https://www.kendalkab.go.id/berita/id/20261205001/pemkab_kendal_bersama_bobon_santoso_masak_brongkos_kenalkan_kuliner_khas""",cul011_sumpil_kendal.md,processed
+CUL012,"""Pecel Terong dengan Wader Kendal""","""kuliner_khas""","""https://www.kendalkab.go.id/berita/id/20261205001/pemkab_kendal_bersama_bobon_santoso_masak_brongkos_kenalkan_kuliner_khas""",cul012_pecel_terong_dengan_wader_kendal.md,processed
+CUL013,"""Pecel Semanggi Kendal""","""kuliner_khas""","""https://www.kendalkab.go.id/berita/id/20261205001/pemkab_kendal_bersama_bobon_santoso_masak_brongkos_kenalkan_kuliner_khas""",cul013_pecel_semanggi_kendal.md,processed
+CUL014,"""Kopi Khas Kendal""","""kuliner_khas""","""https://www.kendalkab.go.id/berita/id/20261205001/pemkab_kendal_bersama_bobon_santoso_masak_brongkos_kenalkan_kuliner_khas""",cul014_kopi_khas_kendal.md,processed
+HIS001,"""Sejarah Kabupaten Kendal""","""sejarah_daerah""","""https://new.kendalkab.go.id/profil/selayang_pandang/sejarah_kendal""",his001_sejarah_kabupaten_kendal.md,processed
+HIS002,"""Tradisi Syawalan Kaliwungu""","""tradisi_budaya_religi""","""https://new.kendalkab.go.id/berita/bupati_kendal_membuka_acara_tradisi_syawalan_tahun_2026""",his002_tradisi_syawalan_kaliwungu.md,processed
+HIS003,Tradisi Kalang Obong Kabupaten Kendal,budaya_tradisi,https://new.kendalkab.go.id/berita/bupati_kendal_hadiri_prosesi_adat_kalang_obong_peringatan_satu_tahun,his003_kalang_obong.md,processed
+HIS004,Sejarah Pabrik Gula Cepiring,sejarah_industri,https://dinarpus.kendalkab.go.id/konten/detailpost/WGdZN3UybGlTNW03SkE3TGlYdlRvdz09/identifikasi-dan-pemindaian-arsip-pg-cepiring.html,his004_pabrik_gula_cepiring.md,processed
+HIS005,Stasiun Semut Cepiring,sejarah_transportasi,https://cepiring.kendalkab.go.id/kabardetail/SzlCNjhMZXFLSDMwWFpyVkVCYWFvZz09/rencana-revitalisasi-stasiun-semut.html,his005_stasiun_semut_cepiring.md,processed
+HIS006,Jembatan Loko Cepiring,sejarah_transportasi,https://peta.kendalkab.go.id/potensi_wilayah?kecamatan=CEPIRING,his006_jembatan_loko_cepiring.md,processed
+HIS007,Kesenian Barongan Kendal,seni_budaya,https://data.kendalkab.go.id/dataset/32675a5d-c377-46f1-bf2e-5283a42c3284/resource/b53a87e6-6d67-4ae7-8d11-2f07755e5614/download/buku-potret-wilayah-2020.pdf#page=62,his007_barongan_kendal.md,processed
+HIS007,"""Tari Opak Abang""","""seni_budaya""","""https://new.kendalkab.go.id/berita/seni_pertunjukan_opak_abang_kendal_ditetapkan_sebagai_warisan_budaya""",his007_tari_opak_abang.md,processed
+HIS008,Tradisi Pesta Laut Pesisir Kendal,budaya_tradisi,https://data.kendalkab.go.id/dataset/32675a5d-c377-46f1-bf2e-5283a42c3284/resource/b53a87e6-6d67-4ae7-8d11-2f07755e5614/download/buku-potret-wilayah-2020.pdf#page=62,his008_pesta_laut_pesisir_kendal.md,processed
+HIS009,Sejarah Desa Rowosari Kendal,sejarah_lokal,https://dokar.kendalkab.go.id/dashbord/public_dashbord/detail_desa/ZTdCOE1UZndsREFDWUV2NllvdVBrZz09,his009_sejarah_desa_rowosari.md,processed
+HIS010,Sejarah Pidodowetan dan Pelabuhan Keruk Kali Bodri,sejarah_lokal_maritim,https://pidodowetan.kendalkab.go.id/sejarah,his010_sejarah_pidodowetan_dan_pelabuhan_keruk.md,processed
+HIS011,Pameran Virtual Sejarah dan Budaya Kendal,sumber_informasi_sejarah_budaya,https://dinarpus.kendalkab.go.id/pameran_kearsipan/2025,his011_pameran_virtual_sejarah_budaya_kendal.md,processed
+HOT001,"""Grand Anugrah""","""penginapan""","""https://new.kendalkab.go.id/direktori-kendal""",hot001_grand_anugrah.md,processed
+HOT002,"""Harnys Garden Villa""","""penginapan""","""https://new.kendalkab.go.id/direktori-kendal""",hot002_harnys_garden_villa.md,processed
+HOT003,"""River Walk Hotel Boja""","""penginapan""","""https://new.kendalkab.go.id/direktori-kendal""",hot003_river_walk_hotel_boja.md,processed
+HOT004,"""Sae Inn Kendal""","""penginapan""","""https://www.saeinn.com/id""",hot004_sae_inn_kendal.md,processed
+REST001,"""Bu Lumintu Resto""","""restoran""","""https://sisparnas.kemenpar.go.id/p/5085""",rest001_bu_lumintu_resto.md,processed
